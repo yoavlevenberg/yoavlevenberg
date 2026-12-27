@@ -2,7 +2,7 @@
 
 # היי, אני יואב 👋
 
-אני בונה משחקים, אתרים וכלים. כאן אפשר לראות אותם, וארבעה מהם אפשר לנסות ישר בדפדפן, בלי להתקין ובלי להירשם.
+אני בונה משחקים, אתרים וכלים. כאן אפשר לראות אותם, וחמישה מהם אפשר לנסות ישר בדפדפן, בלי להתקין ובלי להירשם.
 
 ## כתבתי לבד, מהשורה הראשונה
 
@@ -14,7 +14,7 @@
 - הקוד בודק לבד באיזה צד של השובל נמצא הכדור, וצובע רק את הצד השני.
 - הגרפיקה נכתבת ישירות לזיכרון הווידאו, והצלילים יוצאים מהרמקול של המחשב.
 
-### 🖥️ [Double Task Manager](https://github.com/yoavlevenberg/project_code) (2024, פרויקט גמר בכיתה י"ב)
+### 🖥️ מנהל משימות לרשת: [Double Task Manager](https://github.com/yoavlevenberg/project_code) (2024, פרויקט גמר בכיתה י"ב)
 
 מנהל משימות לכל המחשבים ברשת, ב־Python: רואים מה רץ בכל מחשב, סוגרים תהליכים מרחוק וקובעים מגבלות מעבד וזיכרון.
 
@@ -42,11 +42,11 @@
 
 ### 🖼️ גלריה וירטואלית בתלת־ממד
 
-אולם שהולכים בו, והתמונות שלך תלויות על הקירות. אפשר להכין אותה כמתנה, עם הקדשה ושאלת כניסה אישית.
+מוזיאון שמסתובבים בו מחדר לחדר, והתמונות שלך תלויות על הקירות תחת זרקורים. כותבים הקדשה על הקיר ושולחים את הכול במתנה כקובץ אחד. התמונות לא עולות לשום שרת.
 
-<a href="https://yoavlevenberg.github.io/virtual-gallery-3d/"><img src="https://raw.githubusercontent.com/yoavlevenberg/virtual-gallery-3d/HEAD/docs/screenshots/02-hall.png" width="640" alt="דמות עומדת באולם הגלריה, וציורים תלויים משני הצדדים"></a>
+<a href="https://yoavlevenberg.github.io/virtual-gallery-3d/"><img src="https://raw.githubusercontent.com/yoavlevenberg/virtual-gallery-3d/HEAD/docs/screenshots/02-hall.png" width="640" alt="חדר במוזיאון עם קירות ירוקים, ציורים במסגרות זהב ופתח לחדר הבא"></a>
 
-**[להיכנס לגלריה](https://yoavlevenberg.github.io/virtual-gallery-3d/)** (התשובה בכניסה: `demo`) | [לקוד](https://github.com/yoavlevenberg/virtual-gallery-3d) | React, Three.js
+**[להיכנס לגלריה](https://yoavlevenberg.github.io/virtual-gallery-3d/)** | [לקוד](https://github.com/yoavlevenberg/virtual-gallery-3d) | React, Three.js
 
 ### 🔤 ליגת המילים
 
@@ -54,14 +54,12 @@
 
 **[לשחק](https://yoavlevenberg.github.io/word-league/)** | [לקוד](https://github.com/yoavlevenberg/word-league) | HTML ו־JavaScript, בלי ספריות
 
-## עוד פרויקט
-
 ### 📸 פוטו רולט
 
 משחק מסיבה עד 10 שחקנים: כל אחד מעלה תמונות מהטלפון, וכולם מנחשים של מי כל תמונה. השעון מתחיל רק כשהתמונה נטענה אצל כולם, והתשובה נשארת בשרת עד החשיפה, כך שאי אפשר להציץ.
 
-<img src="https://raw.githubusercontent.com/yoavlevenberg/Photo-Roulette/HEAD/docs/screenshots/03-guess.jpg" width="31%" alt="מסך הניחוש: תמונה, שעון ושמות השחקנים"> <img src="https://raw.githubusercontent.com/yoavlevenberg/Photo-Roulette/HEAD/docs/screenshots/04-reveal.jpg" width="31%" alt="מסך החשיפה: של מי התמונה וכמה נקודות קיבלו"> <img src="https://raw.githubusercontent.com/yoavlevenberg/Photo-Roulette/HEAD/docs/screenshots/05-podium.jpg" width="31%" alt="מסך הסיום: הפודיום">
+<p dir="rtl"><img src="https://raw.githubusercontent.com/yoavlevenberg/Photo-Roulette/HEAD/docs/screenshots/03-guess.jpg" width="31%" alt="מסך הניחוש: תמונה, שעון ושמות השחקנים"> <img src="https://raw.githubusercontent.com/yoavlevenberg/Photo-Roulette/HEAD/docs/screenshots/04-reveal.jpg" width="31%" alt="מסך החשיפה: של מי התמונה וכמה נקודות קיבלו"> <img src="https://raw.githubusercontent.com/yoavlevenberg/Photo-Roulette/HEAD/docs/screenshots/05-podium.jpg" width="31%" alt="מסך הסיום: הפודיום"></p>
 
-[לקוד ולהסבר איך מריצים](https://github.com/yoavlevenberg/Photo-Roulette) | React, Cloudflare Workers, WebSocket
+**[לשחק](https://photo-roulette.yoav-apps.workers.dev)** | [לקוד](https://github.com/yoavlevenberg/Photo-Roulette) | React, Cloudflare Workers, WebSocket
 
 </div>
